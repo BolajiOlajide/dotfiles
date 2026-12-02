@@ -164,7 +164,6 @@ brew bundle --file=./packages/Brewfile.personal
 | `gs` | `git-spice` |
 | `got` | `go test ./...` |
 | `cat` | `bat` |
-| `ping` | `prettyping` |
 | `nuke` | Remove node_modules and reinstall |
 
 ## License

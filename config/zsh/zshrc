@@ -131,7 +131,6 @@ alias gren="git branch -M"
 # Note: aliasing cat to bat may break scripts expecting standard cat output
 # Consider using `bat` explicitly instead, or uncomment the alias below
 alias cat="bat"
-alias ping="prettyping --nolegend"
 alias preview="fzf --preview 'bat --color \"always\" {}'"
 
 # Development
