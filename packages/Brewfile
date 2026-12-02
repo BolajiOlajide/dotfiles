@@ -77,5 +77,7 @@ cask "the-unarchiver"
 cask "zed"
 # Video communication and virtual meeting platform
 cask "zoom"
+# Desktop app for Amp, the frontier coding agent (beta channel)
+cask "ampcode/tap/amp@beta", trusted: true
 go "golang.org/x/tools/cmd/goimports"
 npm "corepack"

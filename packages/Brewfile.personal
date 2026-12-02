@@ -31,5 +31,7 @@ cask "splice"
 cask "stremio"
 # Dictation tool including LLM reformatting
 cask "superwhisper"
+# Deploy and manage apps on Vercel
+cask "vercel"
 # Multimedia player
 cask "vlc"
