@@ -52,3 +52,16 @@ symlinks inside `remotion-best-practices/`, which resolve because every skill is
 linked as a sibling in each provider's skills dir. `remotion-best-practices` is
 the router; start there. To refresh, re-copy that upstream directory over these,
 or run the `remotion-upgrade` skill.
+
+The UI / motion skills (`animate`, `animate-expo`, `animation-performance`,
+`animation-vocabulary`, `apple-design`, `ask-proton`, `ask-sonner`, `break-ui`,
+`choreograph`, `emil-design-eng`, `find-animation-opportunities`, `gestures`,
+`improve-animations`, `learn-taste`, `mobile-native`, `pick-ui-library`,
+`prototype`, `remove-animations`, `review-animations`, `write-swift`) are a
+vendored mirror of [`emilkowalski/skills`](https://github.com/emilkowalski/skills)
+(`skills/`, MIT, upstream `cdc447a`), copied as-is. They cross-link each other via
+`../<skill>/SKILL.md`, which resolves because every skill is linked as a sibling.
+`ask-proton` is the router and is user-invoked only (`/ask-proton`); it's
+upstream's `ask-emil`, renamed locally (folder, `name:`, and heading). To refresh,
+re-clone upstream and copy `skills/*` over these, but copy `ask-emil` onto
+`ask-proton` and re-apply the rename, then `make sync`.
